@@ -72,7 +72,7 @@ const PROFILE = {
   phoneRaw: '7318313568',
   github: 'https://github.com/DharmendraAI/',
   linkedin: 'https://linkedin.com/in/dharmendra-kumar78',
-  photoUrl: './profile.jpg',
+  photoUrl: './profile.jpeg',
   objective:
     'Software Development student (B.Voc, SGPA 9.5) with hands-on experience building database-driven applications in Python, MySQL, and PHP, plus working knowledge of the MERN stack (MongoDB, Express.js, React, Node.js), FastAPI, PostgreSQL, OpenCV, and data analytics (Pandas, Power BI, Tableau). Passionate about writing clean code, designing relational schemas, and solving real-world problems through production-ready software.',
   stats: [
@@ -579,7 +579,7 @@ export default function App() {
 
               {/* Right Profile Photo Frame */}
               <div className="relative shrink-0">
-                <div className="w-56 h-56 sm:w-64 sm:h-64 lg:w-72 lg:h-72 rounded-2xl p-1 bg-gradient-to-tr from-cyan-400 via-emerald-400 to-indigo-500 shadow-2xl shadow-cyan-500/20">
+                <div className="w-64 h-[460px] sm:w-72 sm:h-[520px] lg:w-80 lg:h-[580px] rounded-2xl p-1 bg-gradient-to-tr from-cyan-400 via-emerald-400 to-indigo-500 shadow-2xl shadow-cyan-500/20">
                   <div className="w-full h-full rounded-[14px] overflow-hidden bg-slate-900 flex items-center justify-center relative">
                     {!imgError ? (
                       <img
